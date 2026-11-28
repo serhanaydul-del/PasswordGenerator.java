@@ -46,4 +46,4 @@ This project was created to practice Java programming, methods, user input, cond
 
 ## Author
 
-Developed as a personal Java learning project.
+Serhan Aydul
